@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Sreejith P N — QA Engineer with 6+ years in manual, API and Selenium automation testing. Includes a live in-browser test demo.">
+<link rel="icon" href="data:,">
+<title>Sreejith P N — QA Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b101c; --bg2:#0e1626; --panel:#121c30; --panel2:#16233c;
+  --line:#243355; --ink:#eef2fb; --muted:#a7b4cf; --faint:#7c8cab;
+  --gold:#e8b34b; --gold2:#f5cd7a; --blue:#4f8ff7; --blue2:#7db1ff;
+  --green:#3ecf8e; --red:#ff6b6b; --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 520px at 85% -120px,rgba(79,143,247,.20),transparent 60%),radial-gradient(800px 420px at -10% 240px,rgba(232,179,75,.10),transparent 55%),var(--bg);color:var(--ink);font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--blue2)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+button{font:inherit;cursor:pointer;min-height:40px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,16,28,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{font-weight:800;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--gold)}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.navlinks a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.92rem;padding:8px 10px;border-radius:8px}
+.navlinks a:hover{color:var(--ink);background:var(--panel)}
+
+/* hero */
+.hero{padding:64px 0 44px}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin:0 0 14px}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+.headline{font-size:clamp(1.15rem,2.6vw,1.5rem);color:var(--blue2);font-weight:700;margin:0 0 18px}
+.summary{max-width:720px;color:var(--muted);font-size:1.06rem;margin:0 0 28px}
+.summary strong{color:var(--ink)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:800;text-decoration:none;border:1px solid transparent;min-height:48px}
+.btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231a05}
+.btn-gold:hover{filter:brightness(1.06)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue2)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.metric{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px}
+.metric .num{font-size:2rem;font-weight:800;line-height:1;color:var(--gold)}
+.metric .lbl{color:var(--muted);font-size:.9rem;margin-top:8px;line-height:1.4}
+
+/* sections */
+section{padding:44px 0}
+h2{font-size:clamp(1.6rem,3.4vw,2.1rem);margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:760px;margin:0 0 26px}
+.rule{width:56px;height:3px;background:var(--gold);border-radius:2px;margin:0 0 18px}
+
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.skill{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.skill h3{margin:0 0 6px;font-size:1.08rem}
+.skill p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.84rem;font-weight:700;padding:6px 11px;border-radius:999px;background:rgba(79,143,247,.12);color:var(--blue2);border:1px solid rgba(79,143,247,.35)}
+.chip.gold{background:rgba(232,179,75,.10);color:var(--gold2);border-color:rgba(232,179,75,.4)}
+
+/* timeline */
+.timeline{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;padding:0 0 30px}
+.job:last-child{padding-bottom:4px}
+.job::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.job .when{font-family:"JetBrains Mono",monospace;font-size:.82rem;color:var(--gold2)}
+.job h3{margin:4px 0 2px;font-size:1.15rem}
+.job .where{color:var(--blue2);font-weight:700;font-size:.95rem;margin:0 0 8px}
+.job p{color:var(--muted);margin:0;max-width:760px}
+
+/* demo */
+.demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.panel-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--panel2);flex-wrap:wrap}
+.panel-head h3{margin:0;font-size:1.02rem}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);flex:none}
+.tag{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--faint)}
+.panel-body{padding:18px}
+label{display:block;font-weight:700;font-size:.9rem;margin:0 0 6px}
+input{width:100%;padding:11px 13px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;min-height:44px}
+input::placeholder{color:var(--faint)}
+.field{margin-bottom:14px}
+.btn-blue{background:linear-gradient(180deg,var(--blue2),var(--blue));color:#081426;border:none;padding:11px 20px;border-radius:10px;font-weight:800}
+.btn-blue:hover{filter:brightness(1.07)}
+.btn-blue:disabled{opacity:.55;cursor:wait}
+.hint{color:var(--faint);font-size:.86rem;margin:12px 0 0}
+.hint code{font-family:"JetBrains Mono",monospace;color:var(--gold2)}
+.alert{border-radius:10px;padding:11px 14px;font-weight:700;font-size:.93rem;margin:0 0 14px}
+.alert-error{background:rgba(255,107,107,.12);border:1px solid rgba(255,107,107,.5);color:#ffb3b3}
+.alert-ok{background:rgba(62,207,142,.12);border:1px solid rgba(62,207,142,.5);color:#9be8c4}
+[hidden]{display:none !important}
+.welcome{color:var(--muted);margin:0 0 14px}
+.welcome strong{color:var(--ink)}
+.searchrow{display:flex;gap:10px}
+.searchrow input{flex:1;min-width:0}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.product{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg2);display:flex;flex-direction:column;gap:4px}
+.product .pname{font-weight:800;line-height:1.3}
+.product .pcat{color:var(--faint);font-size:.82rem}
+.product .price{color:var(--gold);font-weight:800;font-size:1.05rem;margin:4px 0 10px}
+.add-to-cart{margin-top:auto;background:transparent;border:1px solid var(--blue);color:var(--blue2);border-radius:9px;padding:9px 12px;font-weight:800}
+.add-to-cart:hover{background:rgba(79,143,247,.14)}
+.no-results{grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px;padding:26px 16px}
+.cartbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.cartbar .stat{color:var(--muted);font-size:.95rem}
+.cartbar .stat strong{color:var(--ink)}
+.cartbar .stat .gold{color:var(--gold)}
+#checkout-btn{margin-left:auto}
+.checkout{border-top:1px solid var(--line);margin-top:18px;padding-top:18px}
+.checkout h4{margin:0 0 14px;font-size:1rem}
+.hl{outline:3px solid var(--gold) !important;outline-offset:2px;box-shadow:0 0 0 6px rgba(232,179,75,.18);transition:box-shadow .2s}
+
+/* runner */
+.runrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+#run-btn{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231a05;border:none;padding:12px 24px;border-radius:11px;font-weight:800;font-size:1rem}
+#run-btn:disabled{opacity:.55;cursor:wait}
+.run-status{font-family:"JetBrains Mono",monospace;font-size:.85rem;color:var(--muted)}
+.progress{height:8px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);overflow:hidden;margin-bottom:14px}
+.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--green));transition:width .4s ease}
+#test-log{background:#070c16;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-family:"JetBrains Mono",monospace;font-size:.82rem;line-height:1.75;height:430px;overflow-y:auto;white-space:pre-wrap;word-break:break-word}
+#test-log .t-head{color:var(--gold2);font-weight:600}
+#test-log .t-step{color:#c6d3ee}
+#test-log .t-pass{color:var(--green)}
+#test-log .t-fail{color:var(--red)}
+#test-log .t-dim{color:var(--faint)}
+#test-log .t-build{color:var(--green);font-weight:600;font-size:.95rem}
+.summary-box{margin-top:14px;border:1px solid rgba(62,207,142,.5);background:rgba(62,207,142,.08);border-radius:12px;padding:14px 16px;font-weight:700}
+.summary-box.fail{border-color:rgba(255,107,107,.5);background:rgba(255,107,107,.08)}
+.note{color:var(--muted);font-size:.93rem;margin:16px 0 0;max-width:820px}
+.note strong{color:var(--ink)}
+
+/* code tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:0}
+.tab{background:var(--panel);border:1px solid var(--line);border-bottom:none;color:var(--muted);padding:10px 16px;border-radius:11px 11px 0 0;font-weight:800;font-size:.9rem;font-family:"JetBrains Mono",monospace}
+.tab[aria-selected="true"]{background:#070c16;color:var(--gold2)}
+.codebox{background:#070c16;border:1px solid var(--line);border-radius:0 14px 14px 14px;padding:18px}
+.codebox pre{margin:0;font-family:"JetBrains Mono",monospace;font-size:.82rem;line-height:1.65;color:#d7e1f5;white-space:pre-wrap;overflow-wrap:anywhere}
+.repo-line{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px;color:var(--muted)}
+.repo-line code{font-family:"JetBrains Mono",monospace;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 10px;color:var(--gold2);font-size:.86rem}
+
+/* education + contact */
+.edu{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}
+.edu .skill p{margin-bottom:0}
+.contact{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:30px;text-align:center}
+.contact h2{margin-bottom:10px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 22px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--faint);font-size:.9rem}
+footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+
+@media (max-width:860px){
+  .demo-grid{grid-template-columns:1fr}
+  .skills,.edu{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  #test-log{height:340px}
+  .hero{padding:44px 0 32px}
+}
+@media (max-width:640px){
+  nav .wrap{gap:8px}
+  .navlinks{margin-left:0}
+  .navlinks a{padding:6px 7px;font-size:.85rem}
+}
+@media (max-width:440px){
+  .products{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  .metric .num{font-size:1.6rem}
+  #checkout-btn{margin-left:0;width:100%}
+  .searchrow{flex-direction:column}
+  .tab{padding:10px 11px;font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .progress>div{transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">Sreejith <span>P N</span></a>
+    <div class="navlinks">
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#demo">Live Demo</a>
+      <a href="#selenium">Selenium Project</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Thodupuzha, Kerala, India</p>
+    <h1>Sreejith P N</h1>
+    <p class="headline">QA Engineer — Manual, API &amp; Selenium Automation Testing</p>
+    <p class="summary">Software test engineer with <strong>6+ years at Wipro</strong>, testing financial-services and automotive applications. I build <strong>Selenium WebDriver + Java BDD frameworks</strong> (Cucumber, TestNG, Maven), test REST APIs with Postman, and run thorough manual functional, regression and exploratory testing in Agile teams. Don't just read about it — <strong>run my test suite against the demo app below</strong> and watch every step execute.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#demo">▶ Run live test demo</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/sreejith-pn-377502180" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+    <div class="metrics">
+      <div class="metric"><div class="num">6+</div><div class="lbl">years of software testing at Wipro</div></div>
+      <div class="metric"><div class="num">75%</div><div class="lbl">of application functionalities covered by automation</div></div>
+      <div class="metric"><div class="num">+15 pts</div><div class="lbl">automation coverage raised, to reach that 75%</div></div>
+      <div class="metric"><div class="num">−20%</div><div class="lbl">regression execution time, per cycle</div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="skills">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Core skills</h2>
+    <p class="lede">Automation-first, but grounded in strong manual testing — the combination that catches what scripts alone miss.</p>
+    <div class="skills">
+      <div class="skill">
+        <h3>Test Automation</h3>
+        <p>UI test automation with Selenium WebDriver and Java, written as BDD scenarios with Cucumber/Gherkin and run with TestNG and Maven.</p>
+        <div class="chips"><span class="chip gold">Selenium WebDriver</span><span class="chip gold">Java</span><span class="chip">BDD · Cucumber / Gherkin</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">IntelliJ IDEA</span></div>
+      </div>
+      <div class="skill">
+        <h3>API &amp; Data Testing</h3>
+        <p>REST API validation end to end — payloads, status codes and the data behind them.</p>
+        <div class="chips"><span class="chip gold">Postman</span><span class="chip">REST API testing</span><span class="chip">JSON validation</span><span class="chip">Status-code checks</span><span class="chip">Data-integrity checks</span><span class="chip">Basic SQL</span></div>
+      </div>
+      <div class="skill">
+        <h3>Manual Testing</h3>
+        <p>Functional, regression, exploratory and end-to-end testing, including cross-browser and cross-device checks.</p>
+        <div class="chips"><span class="chip">Functional</span><span class="chip">Regression</span><span class="chip">Exploratory</span><span class="chip">End-to-end</span><span class="chip">Cross-browser</span><span class="chip">Cross-device</span></div>
+      </div>
+      <div class="skill">
+        <h3>Process &amp; Tools</h3>
+        <p>Agile/Scrum delivery with JIRA and Rally, version control in Git/GitHub, and CI/CD with GitHub Actions.</p>
+        <div class="chips"><span class="chip">Agile / Scrum</span><span class="chip">SDLC / STLC</span><span class="chip">JIRA</span><span class="chip">Rally</span><span class="chip">Git &amp; GitHub</span><span class="chip gold">GitHub Actions CI/CD</span><span class="chip">GitHub Copilot</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Experience</h2>
+    <p class="lede">Six-plus years at Wipro, progressing from technical support into manual testing and then manual + automation.</p>
+    <div class="timeline">
+      <div class="job">
+        <div class="when">03/2023 — Present</div>
+        <h3>Test Engineer (Manual &amp; Automation)</h3>
+        <p class="where">Wipro · automotive client</p>
+        <p>Manual and automation testing for automotive applications, using Selenium WebDriver, Java, Cucumber, TestNG and Maven. Automation covers <strong>75% of application functionalities</strong> — coverage raised by 15 percentage points to reach 75% — and regression execution time is down <strong>20% per cycle</strong>.</p>
+      </div>
+      <div class="job">
+        <div class="when">07/2020 — 02/2023</div>
+        <h3>Test Engineer (Manual)</h3>
+        <p class="where">Wipro · financial-services client</p>
+        <p>Manual testing for a financial-services client: functional, regression, exploratory and end-to-end testing, REST API testing in Postman with JSON validation and data-integrity checks, and cross-browser / cross-device testing.</p>
+      </div>
+      <div class="job">
+        <div class="when">07/2019 — 06/2020</div>
+        <h3>Technical Support Engineer</h3>
+        <p class="where">Wipro</p>
+        <p>Technical support role at Wipro — the starting point of a career that moved into software testing in July 2020.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Live demo: watch the tests run</h2>
+    <p class="lede">On the left, <strong>ShopKart</strong> — a small demo store you can use yourself (login <code style="font-family:'JetBrains Mono',monospace;color:var(--gold2)">demo / demo123</code>). On the right, an automated runner that executes <strong>6 end-to-end tests</strong> against it: logging in, searching, adding to cart and checking out, with every step and assertion logged.</p>
+
+    <div class="demo-grid">
+      <!-- Demo app -->
+      <div class="panel" aria-label="ShopKart demo store">
+        <div class="panel-head"><span class="dot" aria-hidden="true"></span><h3>ShopKart — demo store</h3><span class="tag">application under test</span></div>
+        <div class="panel-body">
+          <div id="login-section">
+            <p class="alert alert-error" id="login-error" role="alert" hidden>Invalid username or password. Please try again.</p>
+            <div class="field">
+              <label for="login-username">Username</label>
+              <input id="login-username" type="text" autocomplete="off" placeholder="Enter username">
+            </div>
+            <div class="field">
+              <label for="login-password">Password</label>
+              <input id="login-password" type="password" autocomplete="off" placeholder="Enter password">
+            </div>
+            <button class="btn-blue" id="login-btn" type="button">Log in</button>
+            <p class="hint">Demo credentials: <code>demo</code> / <code>demo123</code> — try a wrong password first to see the error state.</p>
+          </div>
+
+          <div id="app-section" hidden>
+            <p class="welcome">Welcome back, <strong>demo</strong>. What are you shopping for today?</p>
+            <div class="searchrow">
+              <input id="search-input" type="search" placeholder="Search products…" aria-label="Search products">
+              <button class="btn-blue" id="search-btn" type="button">Search</button>
+            </div>
+            <div class="products" id="product-list"></div>
+            <div class="cartbar">
+              <span class="stat">Cart: <strong id="cart-count">0</strong> item(s)</span>
+              <span class="stat">Total: <strong class="gold" id="cart-total">₹0</strong></span>
+              <button class="btn-blue" id="checkout-btn" type="button">Checkout</button>
+            </div>
+
+            <div class="checkout" id="checkout-section" hidden>
+              <h4>Checkout</h4>
+              <p class="alert alert-error" id="checkout-error" role="alert" hidden></p>
+              <p class="alert alert-ok" id="order-success" role="status" hidden></p>
+              <div class="field">
+                <label for="checkout-name">Full name</label>
+                <input id="checkout-name" type="text" autocomplete="off" placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="checkout-email">Email</label>
+                <input id="checkout-email" type="email" autocomplete="off" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label for="checkout-address">Delivery address</label>
+                <input id="checkout-address" type="text" autocomplete="off" placeholder="House, street, city, PIN">
+              </div>
+              <button class="btn-blue" id="place-order-btn" type="button">Place order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test runner -->
+      <div class="panel" aria-label="Automated test runner">
+        <div class="panel-head"><span class="dot" aria-hidden="true"></span><h3>Automated test runner</h3><span class="tag">6 end-to-end tests</span></div>
+        <div class="panel-body">
+          <div class="runrow">
+            <button id="run-btn" type="button">▶ Run Tests</button>
+            <span class="run-status" id="run-status">Ready — press Run Tests</span>
+          </div>
+          <div class="progress" aria-hidden="true"><div id="run-progress"></div></div>
+          <div id="test-log" aria-live="polite"><span class="t-dim">Test output will appear here.
+Suite: ShopKart E2E (login · search · cart · checkout)
+Press “Run Tests” to execute all 6 tests against the demo store.</span></div>
+          <div class="summary-box" id="run-summary" hidden></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="note"><strong>How this works, honestly:</strong> Selenium WebDriver drives a real browser from Java and runs locally or in CI — it can't execute inside a visitor's web page. So this in-browser runner performs the <strong>same steps and the same assertions</strong> as my Selenium + Cucumber suite (shown below), against the same page, using the same element IDs the Selenium tests locate by. The full Java project ships in the <strong>selenium-project</strong> folder alongside this site, and <code style="font-family:'JetBrains Mono',monospace;color:var(--gold2)">mvn test</code> runs it against this very page.</p>
+  </div>
+</section>
+
+<section id="selenium">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>The Selenium project behind it</h2>
+    <p class="lede">Selenium WebDriver + Java, BDD with Cucumber/Gherkin, TestNG runner, Maven build, Page Object Model, and GitHub Actions CI. The scenarios below are the same six tests you just ran.</p>
+
+    <div class="tabs" role="tablist" aria-label="Code samples">
+      <button class="tab" role="tab" id="tab-feature" aria-selected="true" aria-controls="panel-feature" type="button">shopkart.feature</button>
+      <button class="tab" role="tab" id="tab-login" aria-selected="false" aria-controls="panel-login" type="button">LoginPage.java</button>
+      <button class="tab" role="tab" id="tab-steps" aria-selected="false" aria-controls="panel-steps" type="button">ShopKartSteps.java</button>
+      <button class="tab" role="tab" id="tab-ci" aria-selected="false" aria-controls="panel-ci" type="button">ci.yml</button>
+    </div>
+
+    <div class="codebox" role="tabpanel" id="panel-feature" aria-labelledby="tab-feature"><pre>Feature: ShopKart end-to-end shopping
+  As a shopper
+  I want to log in, search, add items to the cart and check out
+  So that I can place an order with confidence
+
+  Background:
+    Given I open the ShopKart demo store
+
+  Scenario: Invalid login is rejected
+    When I log in with username "demo" and password "wrong-password"
+    Then I should see the error "Invalid username or password"
+
+  Scenario: Valid login opens the store
+    When I log in with username "demo" and password "demo123"
+    Then the product catalogue should be displayed
+
+  Scenario: Search filters the catalogue
+    Given I am logged in as "demo"
+    When I search for "Wireless"
+    Then 2 products should be listed
+    And every listed product name should contain "Wireless"
+
+  Scenario: Search with no match shows an empty state
+    Given I am logged in as "demo"
+    When I search for "xyznotfound"
+    Then I should see "No products found"
+
+  Scenario: Adding products updates the cart
+    Given I am logged in as "demo"
+    When I add "Wireless Headphones" to the cart
+    And I add "Wireless Mouse" to the cart
+    Then the cart should show 2 items
+    And the cart total should be "₹3,498"
+
+  Scenario: Checkout validates the form, then places the order
+    Given I am logged in as "demo"
+    And I have added "Wireless Headphones" to the cart
+    When I proceed to checkout
+    And I place the order with an empty form
+    Then I should see a checkout validation error
+    When I enter name "Sreejith P N", email "demo@example.com"
+      and address "Thodupuzha, Kerala 685584"
+    And I place the order
+    Then the order should be confirmed with an order ID</pre></div>
+
+    <div class="codebox" role="tabpanel" id="panel-login" aria-labelledby="tab-login" hidden><pre>package pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import java.time.Duration;
+
+/** Page Object for the ShopKart login form. */
+public class LoginPage {
+
+    private final WebDriver driver;
+    private final WebDriverWait wait;
+
+    private final By usernameField = By.id("login-username");
+    private final By passwordField = By.id("login-password");
+    private final By loginButton   = By.id("login-btn");
+    private final By loginError    = By.id("login-error");
+    private final By appSection    = By.id("app-section");
+
+    public LoginPage(WebDriver driver) {
+        this.driver = driver;
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+    }
+
+    public void loginAs(String username, String password) {
+        wait.until(ExpectedConditions.visibilityOfElementLocated(usernameField));
+        driver.findElement(usernameField).clear();
+        driver.findElement(usernameField).sendKeys(username);
+        driver.findElement(passwordField).clear();
+        driver.findElement(passwordField).sendKeys(password);
+        driver.findElement(loginButton).click();
+    }
+
+    public String getErrorMessage() {
+        return wait.until(
+            ExpectedConditions.visibilityOfElementLocated(loginError)).getText();
+    }
+
+    public boolean isStoreDisplayed() {
+        return wait.until(
+            ExpectedConditions.visibilityOfElementLocated(appSection)).isDisplayed();
+    }
+}</pre></div>
+
+    <div class="codebox" role="tabpanel" id="panel-steps" aria-labelledby="tab-steps" hidden><pre>package stepdefinitions;
+
+import io.cucumber.java.en.*;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.testng.Assert;
+import pages.LoginPage;
+import pages.ShopPage;
+
+public class ShopKartSteps {
+
+    private final WebDriver driver = Hooks.getDriver();
+    private final LoginPage loginPage = new LoginPage(driver);
+    private final ShopPage shopPage = new ShopPage(driver);
+
+    @Given("I open the ShopKart demo store")
+    public void openStore() {
+        driver.get(System.getProperty("base.url"));
+    }
+
+    @When("I log in with username {string} and password {string}")
+    public void login(String username, String password) {
+        loginPage.loginAs(username, password);
+    }
+
+    @Then("I should see the error {string}")
+    public void errorShown(String expected) {
+        Assert.assertTrue(loginPage.getErrorMessage().contains(expected),
+            "Expected login error to contain: " + expected);
+    }
+
+    @Then("the product catalogue should be displayed")
+    public void catalogueDisplayed() {
+        Assert.assertTrue(loginPage.isStoreDisplayed());
+        Assert.assertEquals(shopPage.productCount(), 6);
+    }
+
+    @When("I search for {string}")
+    public void search(String term) {
+        shopPage.searchFor(term);
+    }
+
+    @Then("{int} products should be listed")
+    public void productsListed(int expected) {
+        Assert.assertEquals(shopPage.productCount(), expected);
+    }
+
+    @When("I add {string} to the cart")
+    public void addToCart(String productName) {
+        shopPage.addToCart(productName);
+    }
+
+    @Then("the cart should show {int} items")
+    public void cartCount(int expected) {
+        Assert.assertEquals(shopPage.cartCount(), expected);
+    }
+
+    @Then("the cart total should be {string}")
+    public void cartTotal(String expected) {
+        Assert.assertEquals(shopPage.cartTotal(), expected);
+    }
+
+    @Then("the order should be confirmed with an order ID")
+    public void orderConfirmed() {
+        String confirmation = driver.findElement(By.id("order-success")).getText();
+        Assert.assertTrue(confirmation.matches(".*Order ID: SK-\\d+.*"),
+            "Unexpected confirmation: " + confirmation);
+    }
+}</pre></div>
+
+    <div class="codebox" role="tabpanel" id="panel-ci" aria-labelledby="tab-ci" hidden><pre># .github/workflows/ci.yml — run the Selenium suite on every push
+name: Selenium E2E Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - name: Serve the portfolio page locally
+        run: |
+          python3 -m http.server 8080 &amp;
+          sleep 2
+
+      - name: Run Selenium + Cucumber suite (headless Chrome)
+        working-directory: selenium-project
+        run: mvn test -Dbase.url=http://localhost:8080 -Dheadless=true
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cucumber-reports
+          path: selenium-project/target/cucumber-reports/</pre></div>
+
+    <div class="repo-line">
+      <span>Full source ships in the</span><code>selenium-project/</code><span>folder — run it against this page with</span><code>mvn test</code>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>Education &amp; training</h2>
+    <div class="edu">
+      <div class="skill">
+        <h3>B.Tech, Computer Science &amp; Engineering</h3>
+        <p>Viswajyothi College of Engineering and Technology, Vazhakulam, Kerala — completed August 2018.</p>
+      </div>
+      <div class="skill">
+        <h3>Professional training</h3>
+        <p>Webomates AI / AI-healing automation (03/2025) · Wipro Selenium training (03/2022).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let's talk quality</h2>
+      <p>For QA opportunities, or to request my resume with full contact details, reach me on LinkedIn.</p>
+      <a class="btn btn-gold" href="https://www.linkedin.com/in/sreejith-pn-377502180" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sreejith P N · QA Engineer · Thodupuzha, Kerala, India</span>
+    <span>Selenium · Java · Cucumber · TestNG · Postman · GitHub Actions</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var PRODUCTS = [
+    {name:"Wireless Headphones", cat:"Audio", price:2499},
+    {name:"Mechanical Keyboard", cat:"Accessories", price:3999},
+    {name:"USB-C Hub", cat:"Accessories", price:1899},
+    {name:"Laptop Stand", cat:"Workspace", price:1299},
+    {name:"Webcam HD", cat:"Workspace", price:2799},
+    {name:"Wireless Mouse", cat:"Accessories", price:999}
+  ];
+  var cart = [];
+
+  function inr(n){ return "₹" + n.toLocaleString("en-IN"); }
+
+  function renderProducts(list){
+    var box = $("product-list");
+    box.innerHTML = "";
+    if(!list.length){
+      var empty = document.createElement("div");
+      empty.className = "no-results";
+      empty.id = "no-results";
+      empty.textContent = "No products found. Try a different search.";
+      box.appendChild(empty);
+      return;
+    }
+    list.forEach(function(p){
+      var card = document.createElement("div");
+      card.className = "product";
+      var name = document.createElement("div"); name.className = "pname"; name.textContent = p.name;
+      var cat = document.createElement("div"); cat.className = "pcat"; cat.textContent = p.cat;
+      var price = document.createElement("div"); price.className = "price"; price.textContent = inr(p.price);
+      var btn = document.createElement("button");
+      btn.type = "button"; btn.className = "add-to-cart";
+      btn.setAttribute("data-product", p.name);
+      btn.textContent = "Add to cart";
+      btn.addEventListener("click", function(){
+        cart.push(p); updateCart();
+        btn.textContent = "Added ✓";
+        setTimeout(function(){ btn.textContent = "Add to cart"; }, 900);
+      });
+      card.appendChild(name); card.appendChild(cat); card.appendChild(price); card.appendChild(btn);
+      box.appendChild(card);
+    });
+  }
+  function updateCart(){
+    $("cart-count").textContent = String(cart.length);
+    var total = cart.reduce(function(s,p){ return s + p.price; }, 0);
+    $("cart-total").textContent = inr(total);
+  }
+  function doSearch(){
+    var q = $("search-input").value.trim().toLowerCase();
+    renderProducts(PRODUCTS.filter(function(p){
+      return !q || p.name.toLowerCase().indexOf(q) !== -1 || p.cat.toLowerCase().indexOf(q) !== -1;
+    }));
+  }
+  function doLogin(){
+    var u = $("login-username").value.trim();
+    var p = $("login-password").value;
+    if(u === "demo" && p === "demo123"){
+      $("login-error").hidden = true;
+      $("login-section").hidden = true;
+      $("app-section").hidden = false;
+    } else {
+      $("login-error").hidden = false;
+    }
+  }
+  function doCheckout(){
+    $("checkout-section").hidden = false;
+    $("checkout-section").scrollIntoView({behavior:"smooth", block:"nearest"});
+  }
+  function placeOrder(){
+    var name = $("checkout-name").value.trim();
+    var email = $("checkout-email").value.trim();
+    var address = $("checkout-address").value.trim();
+    var err = $("checkout-error"), ok = $("order-success");
+    var problems = [];
+    if(!name) problems.push("full name");
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push("a valid email");
+    if(!address) problems.push("delivery address");
+    if(!cart.length) problems.push("at least one item in the cart");
+    if(problems.length){
+      ok.hidden = true;
+      err.textContent = "Please provide " + problems.join(", ") + ".";
+      err.hidden = false;
+      return;
+    }
+    err.hidden = true;
+    var orderId = "SK-" + Math.floor(100000 + Math.random() * 900000);
+    ok.textContent = "Order placed successfully! Order ID: " + orderId + " · " + cart.length +
+      " item(s) · Total " + $("cart-total").textContent + ". Thank you, " + name + ".";
+    ok.hidden = false;
+    cart = []; updateCart();
+  }
+  function resetApp(){
+    cart = []; updateCart();
+    $("login-username").value = ""; $("login-password").value = "";
+    $("login-error").hidden = true;
+    $("login-section").hidden = false;
+    $("app-section").hidden = true;
+    $("search-input").value = "";
+    renderProducts(PRODUCTS);
+    $("checkout-section").hidden = true;
+    $("checkout-name").value = ""; $("checkout-email").value = ""; $("checkout-address").value = "";
+    $("checkout-error").hidden = true; $("checkout-error").textContent = "";
+    $("order-success").hidden = true; $("order-success").textContent = "";
+  }
+
+  $("login-btn").addEventListener("click", doLogin);
+  $("login-password").addEventListener("keydown", function(e){ if(e.key === "Enter") doLogin(); });
+  $("search-btn").addEventListener("click", doSearch);
+  $("search-input").addEventListener("keydown", function(e){ if(e.key === "Enter") doSearch(); });
+  $("checkout-btn").addEventListener("click", doCheckout);
+  $("place-order-btn").addEventListener("click", placeOrder);
+  renderProducts(PRODUCTS);
+
+  /* ---------- code tabs ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  tabs.forEach(function(tab){
+    tab.addEventListener("click", function(){
+      tabs.forEach(function(t){
+        t.setAttribute("aria-selected", t === tab ? "true" : "false");
+        $(t.getAttribute("aria-controls")).hidden = t !== tab;
+      });
+    });
+  });
+
+  /* ---------- in-browser test runner ----------
+     Executes the same steps and assertions as the Selenium + Cucumber
+     suite, against the same element IDs the Java tests locate by. */
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var STEP = reduced ? 60 : 420;
+  function wait(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+  var logEl = $("test-log");
+
+  function log(text, cls){
+    var line = document.createElement("div");
+    if(cls) line.className = cls;
+    line.textContent = text;
+    logEl.appendChild(line);
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+  function highlight(el){
+    if(!el) return;
+    el.classList.add("hl");
+    el.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"center"});
+    setTimeout(function(){ el.classList.remove("hl"); }, STEP + 350);
+  }
+  function assert(cond, message){
+    if(cond){ log("    ✓ assert: " + message, "t-pass"); }
+    else { log("    ✗ assert FAILED: " + message, "t-fail"); throw new Error(message); }
+  }
+  async function typeInto(id, text, label){
+    var el = $(id);
+    highlight(el);
+    log("    → type \"" + text + "\" into #" + id + (label ? " (" + label + ")" : ""), "t-step");
+    el.focus(); el.value = "";
+    var perChar = reduced ? 0 : Math.min(55, 420 / Math.max(text.length, 1));
+    for(var i = 0; i < text.length; i++){
+      el.value += text[i];
+      el.dispatchEvent(new Event("input", {bubbles:true}));
+      if(perChar) await wait(perChar);
+    }
+    await wait(STEP * 0.5);
+  }
+  async function clickEl(el, label){
+    highlight(el);
+    log("    → click " + label, "t-step");
+    await wait(STEP * 0.7);
+    el.click();
+    await wait(STEP);
+  }
+  function visible(el){ return !!el && !el.hidden && el.offsetParent !== null; }
+  function productCards(){ return Array.prototype.slice.call(document.querySelectorAll("#product-list .product")); }
+
+  var TESTS = [
+    { name:"Invalid login is rejected", run: async function(){
+        await typeInto("login-username", "demo", "username");
+        await typeInto("login-password", "wrong-password", "password");
+        await clickEl($("login-btn"), "#login-btn");
+        assert(visible($("login-error")), "login error is displayed");
+        assert($("login-error").textContent.indexOf("Invalid username or password") !== -1,
+          "error text is \"Invalid username or password…\"");
+        assert(!visible($("app-section")), "store stays hidden after failed login");
+    }},
+    { name:"Valid login opens the store", run: async function(){
+        await typeInto("login-username", "demo", "username");
+        await typeInto("login-password", "demo123", "password");
+        await clickEl($("login-btn"), "#login-btn");
+        assert(visible($("app-section")), "#app-section is displayed");
+        assert(productCards().length === 6, "catalogue lists 6 products (found " + productCards().length + ")");
+    }},
+    { name:"Search filters the catalogue", run: async function(){
+        await typeInto("search-input", "Wireless", "search box");
+        await clickEl($("search-btn"), "#search-btn");
+        var cards = productCards();
+        assert(cards.length === 2, "2 products listed for \"Wireless\" (found " + cards.length + ")");
+        assert(cards.every(function(c){ return c.querySelector(".pname").textContent.indexOf("Wireless") !== -1; }),
+          "every listed product name contains \"Wireless\"");
+    }},
+    { name:"Search with no match shows an empty state", run: async function(){
+        await typeInto("search-input", "xyznotfound", "search box");
+        await clickEl($("search-btn"), "#search-btn");
+        assert(productCards().length === 0, "0 products listed");
+        assert(visible($("no-results")) && $("no-results").textContent.indexOf("No products found") !== -1,
+          "\"No products found\" empty state is displayed");
+    }},
+    { name:"Adding products updates the cart", run: async function(){
+        await typeInto("search-input", "", "clear search");
+        await clickEl($("search-btn"), "#search-btn");
+        assert(productCards().length === 6, "catalogue restored to 6 products");
+        await clickEl(document.querySelector('[data-product="Wireless Headphones"]'),
+          "\"Add to cart\" for Wireless Headphones");
+        assert($("cart-count").textContent === "1", "cart count is 1");
+        await clickEl(document.querySelector('[data-product="Wireless Mouse"]'),
+          "\"Add to cart\" for Wireless Mouse");
+        assert($("cart-count").textContent === "2", "cart count is 2");
+        assert($("cart-total").textContent === "₹3,498",
+          "cart total is ₹3,498 (₹2,499 + ₹999), actual " + $("cart-total").textContent);
+    }},
+    { name:"Checkout validates the form, then places the order", run: async function(){
+        await clickEl($("checkout-btn"), "#checkout-btn");
+        await clickEl($("place-order-btn"), "#place-order-btn with empty form");
+        assert(visible($("checkout-error")), "checkout validation error is displayed");
+        assert(!visible($("order-success")), "no order placed with an empty form");
+        await typeInto("checkout-name", "Sreejith P N", "full name");
+        await typeInto("checkout-email", "demo@example.com", "email");
+        await typeInto("checkout-address", "Thodupuzha, Kerala 685584", "address");
+        await clickEl($("place-order-btn"), "#place-order-btn");
+        assert(visible($("order-success")), "order success message is displayed");
+        assert(/Order ID: SK-\d+/.test($("order-success").textContent),
+          "confirmation contains an order ID: \"" + $("order-success").textContent.split("·")[0].trim() + "\"");
+        assert($("cart-count").textContent === "0", "cart is cleared after ordering");
+    }}
+  ];
+
+  var running = false;
+  async function runSuite(){
+    if(running) return;
+    running = true;
+    var runBtn = $("run-btn"), status = $("run-status"), summary = $("run-summary");
+    runBtn.disabled = true;
+    runBtn.textContent = "Running…";
+    summary.hidden = true;
+    logEl.innerHTML = "";
+    $("run-progress").style.width = "0%";
+    resetApp();
+    var started = performance.now();
+    log("ShopKart E2E suite — 6 tests", "t-head");
+    log("Driver: in-browser runner (same steps/assertions as Selenium suite)", "t-dim");
+    log("", "t-dim");
+    var passed = 0;
+    for(var i = 0; i < TESTS.length; i++){
+      status.textContent = "Running test " + (i + 1) + " of " + TESTS.length + "…";
+      log("TEST " + (i + 1) + "/" + TESTS.length + " — " + TESTS[i].name, "t-head");
+      try {
+        await TESTS[i].run();
+        passed++;
+        log("  ✓ PASSED — " + TESTS[i].name, "t-pass");
+      } catch(err) {
+        log("  ✗ FAILED — " + TESTS[i].name + ": " + err.message, "t-fail");
+      }
+      log("", "t-dim");
+      $("run-progress").style.width = Math.round(((i + 1) / TESTS.length) * 100) + "%";
+      await wait(STEP * 0.6);
+    }
+    var seconds = ((performance.now() - started) / 1000).toFixed(1);
+    var allPassed = passed === TESTS.length;
+    log("Tests run: " + TESTS.length + ", Passed: " + passed + ", Failed: " + (TESTS.length - passed) +
+        " · Duration: " + seconds + "s", "t-head");
+    log(allPassed ? "BUILD SUCCESS" : "BUILD FAILURE", allPassed ? "t-build" : "t-fail");
+    status.textContent = allPassed ? "All tests passed" : "Some tests failed";
+    summary.className = "summary-box" + (allPassed ? "" : " fail");
+    summary.textContent = (allPassed ? "✓ " : "✗ ") + passed + "/" + TESTS.length +
+      " tests passed in " + seconds + "s — " + (allPassed ? "BUILD SUCCESS" : "BUILD FAILURE") +
+      ". Try the store yourself now, or press Run Tests to execute the suite again.";
+    summary.hidden = false;
+    runBtn.disabled = false;
+    runBtn.textContent = "▶ Run Tests again";
+    running = false;
+  }
+  $("run-btn").addEventListener("click", runSuite);
+})();
+</script>
+</body>
+</html>
